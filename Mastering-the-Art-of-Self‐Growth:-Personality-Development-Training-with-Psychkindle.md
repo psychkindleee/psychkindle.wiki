@@ -1,4 +1,4 @@
-[Psychkindle](https://psychkindle.com/personality-development.php)Welcome to the psychkindle wiki!
+[Psychkindle] **z![psychkindle](https://psychkindle.com/img/logo3.png)**(https://psychkindle.com/personality-development.php)Welcome to the psychkindle wiki!
 
 # Mastering the Art of Self-Growth: Personality Development Training with Psychkindle!
 
